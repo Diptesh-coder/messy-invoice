@@ -1,0 +1,4 @@
+streamlit>=1.49,<2
+uvicorn>=0.52,<1
+pydantic>=2,<3
+pytest>=8,<10
